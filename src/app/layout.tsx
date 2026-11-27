@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Plus_Jakarta_Sans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const sans = Plus_Jakarta_Sans({
@@ -59,6 +60,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
         {children}
+        <Script id="statcounter" strategy="afterInteractive">
+          {`var sc_project=13372541;var sc_invisible=1;var sc_security="44d92f6b";var s=document.createElement("script");s.async=true;s.src="https://www.statcounter.com/counter/counter.js";document.body.appendChild(s);`}
+        </Script>
       </body>
     </html>
   );
